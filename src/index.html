@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <link rel="icon" href="../img/IMG-20250818-WA0010.jpg" type="image/x-icon">
+  <title>NANA's Juicy Vault - Vault Your Memories</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+    @keyframes pulse-glow {
+
+      0%,
+      100% {
+        box-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700, 0 0 30px #FFD700;
+      }
+
+      50% {
+        box-shadow: 0 0 20px #FFD700, 0 0 40px #FFD700, 0 0 60px #FFD700;
+      }
+    }
+
+    .pulse-glow {
+      animation: pulse-glow 2s infinite;
+    }
+
+    .libertinus-serif-regular {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    .libertinus-serif-semibold {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 600;
+      font-style: normal;
+    }
+
+    .libertinus-serif-bold {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    .libertinus-serif-regular-italic {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    .libertinus-serif-semibold-italic {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    .libertinus-serif-bold-italic {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 700;
+      font-style: italic;
+    }
+
+    .libertinus-serif-bold-bold {
+      font-family: "Libertinus Serif", serif;
+      font-weight: 700;
+      font-style: bold;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-[#693511] to-[#D4AF37] min-h-screen">
+  <header>
+    <nav
+      class="fixed flex justify-between items-center p-4 top-0 right-0 left-0 z-50 backdrop-blur-md shadow-md bg-black/70 text-white">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-2">
+        <img src="../img/IMG-20250818-WA0010.jpg" alt="Logo" class="logo w-10 h-10 rounded-full">
+        <h1 class="md:text-2xl text-sm font-bold text-[#D4AF37]">Nana's Juicy Vault</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-links hidden md:flex space-x-6 font-semibold">
+        <!--Home-->
+        <li
+          class="bg-[#d4af377a] text-[#fdce33] hover:bg-[#D4AF37] transition-all ease-in duration-250 hover:text-white px-6 py-2 rounded-xl">
+          <a class="inline-flex items-center gap-2" href="./index.html">
+            <svg class="w-5 h-5 text-nanaLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path
+                d="M5.25 9.75V20.25A1.75 1.75 0 0 0 7 22h3.5v-5.25a1.5 1.5 0 0 1 3 0V22H17a1.75 1.75 0 0 0 1.75-1.75V9.75" />
+            </svg>
+            Home
+          </a>
+        </li>
+
+        <!--Mint-->
+        <li class="px-6 py-2 rounded-xl hover:bg-[#D4AF37] transition-all ease-in duration-250">
+          <a class="inline-flex items-center gap-2" href="./mint.html">
+            <svg class="w-5 h-5 text-nanaLight" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22C12 17 5 15 5 9.5A6.5 6.5 0 0 1 12 3a6.5 6.5 0 0 1 7 6.5C19 15 12 17 12 22Z" />
+              <path d="M12 22V3" />
+            </svg>
+            Mint
+          </a>
+        </li>
+
+        <!--My NFTs-->
+        <li class="px-6 py-2 rounded-xl hover:bg-[#D4AF37] transition-all ease-in duration-250">
+          <a class="inline-flex items-center gap-2" href="./nfts.html">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+              <polygon points="7 2 17 2 22 12 17 22 7 22 2 12 7 2" />
+              <path d="M9 8h6M9 12h6M9 16h6" />
+            </svg>
+            My NFTs
+          </a>
+        </li>
+
+        <!--Gallery-->
+        <li class="px-6 py-2 rounded-xl hover:bg-[#D4AF37] transition-all ease-in duration-250">
+          <a class="inline-flex items-center gap-2" href="./gallery.html">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <circle cx="9" cy="9" r="1.5" />
+              <path d="M21 15l-5-5-7 7" />
+            </svg>
+            Gallery
+          </a>
+        </li>
+      </ul>
+
+      <!-- Connect Wallet (always visible) -->
+      <button id="connectWalletBtn" data-lov-id="src/components/WalletConnect.tsx:59:8" data-lov-name="Button"
+        data-component-path="src/components/WalletConnect.tsx" data-component-line="59"
+        data-component-file="WalletConnect.tsx" data-component-name="Button"
+        data-component-content="%7B%22text%22%3A%22Connect%20Wallet%22%2C%22className%22%3A%22bg-gradient-primary%20text-primary-foreground%20hover%3Aopacity-90%20transition-opacity%22%7D"
+        class="hover:bg-amber-300  focus:bg-yellow-500 hover:text-black transition-all duration-200 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-10 px-4 py-2 bg-gradient-primary text-primary-foreground hover:opacity-90"><svg
+          xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-wallet w-4 h-4 mr-2" data-lov-id="src/components/WalletConnect.tsx:63:10"
+          data-lov-name="Wallet" data-component-path="src/components/WalletConnect.tsx" data-component-line="63"
+          data-component-file="WalletConnect.tsx" data-component-name="Wallet"
+          data-component-content="%7B%22className%22%3A%22w-4%20h-4%20mr-2%22%7D">
+          <path
+            d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+          </path>
+          <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+        </svg>Connect Wallet</button>
+    </nav>
+  </header>
+
+  <!--Hero Section-->
+  <div data-aos="fade-up" class="hero-section mt-24 flex flex-col items-center justify-center text-center p-6">
+    <div class="hero-image-container">
+      <img src="../img/IMG-20250818-WA0010.jpg" alt="Hero Image" class="hero-image rounded-full shadow-lg w-36 h-36">
+    </div>
+    <h1 class="hero-title libertinus-serif-bold-bold text-5xl uppercase font-bold text-amber-400 mb-6">Vault Your
+      Memories into Value</h1>
+    <p class="hero-description text-2xl font-semibold text-white">Upload an image, lock it for years, and let Nana's Juicy Vault keep
+      it safe.</p>
+    <p class="hero-description text-2xl font-semibold text-amber-300">Transform memories into valuable NFTs</p>
+    <div class="hero-buttons mt-6 flex gap-4">
+      <button
+        class="hero-button transition-all duration-250 hover:shadow-[0_0_20px_#D4AF37] px-12 rounded-xl py-4 bg-amber-400">Connect
+        Wallet</button>
+      <button
+        class="hero-button secondary rounded-xl hover:bg-amber-400 hover:text-black transform-fill duration-250 hover:border-black text-amber-400 px-12 py-4 bg-black border border-amber-400">Explore
+        Gallery</button>
+    </div>
+
+    <!--Fund distribution-->
+    <div data-aos="fade-up" class="fund-distribution">
+
+      <!--Smart Fund-->
+      <div data-aos="fade-up" class="fund-distribution-content bg-gradient-to-br from-[#FFD700]/10 via-[#FFC107]/10 to-[#B8860B]/5 
+                  backdrop-blur-sm border border-yellow-400/30 transition-all duration-300 ease-in-out
+                hover:border-yellow-400 hover:shadow-[0_0_20px_#FFD700] text-white md:p-6 p-2 rounded-lg shadow-lg mt-12">
+        <h1 class="inline-flex libertinus-serif-bold-bold items-center gap-2 text-xl font-bold mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-amber-400">
+            <path d="M3.5 10 8 4h8l4.5 6-8.5 10L3.5 10Z" />
+            <path d="M8 4l4 6 4-6M3.5 10h17M12 20L12 10" />
+          </svg>
+          Smart Fund Distribution
+        </h1>
+        <p class="whitespace-pre-wrap md:whitespace-nowrap"><span class="text-amber-400">60%</span> locked with your NFT
+          • <span class="text-amber-400">30%</span>
+          permanently burned • <span class="text-amber-400">10%</span> added to liquidity</p>
+      </div>
+
+      <!--Drag & Drop Section-->
+      <div data-aos="fade-up"
+        class="fund-distribution-image bg-gradient-to-br from-[#FFD700]/10 via-[#FFC107]/10 to-[#B8860B]/5 
+                  backdrop-blur-sm border border-yellow-400/30 transition-all duration-300 ease
+                hover:border-yellow-400 hover:shadow-[0_0_20px_#FFD700] md:px-30 py-6 px-16 rounded-lg shadow-lg inline-flex items-center gap-2 text-white mt-8">
+        <!-- Drag & Drop SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="md:w-16 md:h-16 w-8 h-8 text-amber-400" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+        </svg>
+        <!--Text-->
+        <div>
+          <h1
+            class="libertinus-serif-bold-bold md:text-xl text-sm md:whitespace-normal whitespace-nowrap font-bold mb-4">
+            Drag & Drop Your Masterpiece
+          </h1>
+          <p class="md:text-xl text-sm">JPG, PNG, or GIF • Up to 50MB</p>
+        </div>
+      </div>
+
+      <!--Mint Button-->
+      <div data-aos="fade-up" class="fund-button-div mt-12">
+        <a href="./mint.html">
+        <button class="fund-button pulse-glow bg-amber-400 font-semibold p-6 md:text-2xl text-sm">&star; Mint as NFTSs &
+          Lock Funds
+          &star;</button>
+      </div>
+        </a>
+    </div>
+  </div>
+
+  <!--Instructions Section-->
+  <section class="instructions bg-[#52412E] py-32 px-8 mt-24" data-aos="fade-up">
+    <div class="instructions-header text-center mb-8">
+      <h1 class="text-6xl libertinus-serif-bold-bold text-amber-400 font-(serif:--font-libertinus)">How It Works</h1>
+      <p class="text-white font-medium text-xl mt-6">Three simple steps to transform your memories into valuable digital
+        assets</p>
+    </div>
+
+    <div class="steps flex md:flex-row flex-col items-center gap-8 text-center mb-12">
+
+      <!--Step 1, 2, 3-->
+      <!--Step 1-->
+      <div data-aos="fade-up"
+        class="step border-yellow-400/30 hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700] transition-all duration-400 ease-in inline-flex flex-col items-center gap-4 px-8 p-6 bg-[#D4AF37]/10 rounded-lg shadow-lg">
+        <h1 class="absolute libertinus-serif-bold-bold text-5xl top-0 right-0 text-[#d4af3767]">01</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-amber-400" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+        </svg>
+        <h2 class="text-amber-400 text-3xl font-bold">Upload Your Image</h2>
+        <p class="text-white">Upload your precious memories or artistic creations to be immortalized as NFTs on the
+          Cronos blockchain</p>
+      </div>
+
+      <!--Step 2-->
+      <div data-aos="fade-up"
+        class="step border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700] inline-flex flex-col items-center gap-4 p-6 bg-[#D4AF37]/10 rounded-lg shadow-lg">
+        <h1 class="absolute libertinus-serif-bold-bold text-5xl top-0 right-0 text-[#d4af3767]">02</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
+          class="w-16 h-16 text-amber-400">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 10-8 0v4M5 11h14v10H5V11z" />
+        </svg>
+        <h2 class="text-amber-400 text-3xl font-bold">Choose Lock Period</h2>
+        <p class="text-white">Select your lock duration (2-10 years) and deposit CRO to secure your investment and
+          maximize returns</p>
+      </div>
+
+      <!--Step 3-->
+      <div data-aos="fade-up"
+        class="step border-yellow-400/30 transition-all duration-500 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700] inline-flex flex-col items-center gap-4 p-6 bg-[#D4AF37]/10 rounded-lg shadow-lg">
+        <h1 class="absolute libertinus-serif-bold-bold text-5xl top-0 right-0 text-[#d4af3767]">03</h1>
+        <svg class="w-16 h-16 text-amber-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor" stroke-width="1.5">
+          <path d="M12 22C12 17 5 15 5 9.5A6.5 6.5 0 0 1 12 3a6.5 6.5 0 0 1 7 6.5C19 15 12 17 12 22Z" />
+          <path d="M12 22V3" />
+        </svg>
+        <h2 class="text-amber-400 text-3xl font-bold">Mint & Lock Funds</h2>
+        <p class="text-white">Your NFT is minted and CRO is intelligently split: 60% locked, 30% burned, 10% to
+          liquidity</p>
+      </div>
+    </div>
+  </section>
+
+  <!--Data Section-->
+  <section class="data-section bg-[#352315] py-32 px-8" data-aos="fade-up">
+    <div class="data-header text-center mb-8 ">
+      <h1 class="text-6xl libertinus-serif-bold-bold text-amber-400 font-(serif:--font-libertinus)">Nana's Juicy Vault by the Numbers
+      </h1>
+      <p class="font-medium text-xl mt-6 text-white">Real-time statistics from our growing community</p>
+    </div>
+
+    <div class="data-cards flex flex-wrap text-center justify-center gap-8">
+      <div data-aos="fade-up"
+        class="data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">000</h2>
+        <p class="text-xl font-semibold text-white">NFTs Minted</p>
+      </div>
+      <div data-aos="fade-up"
+        class="data-card libertinus-serif-bold-bold bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <h2 class="text-3xl font-bold text-amber-400">000</h2>
+        <p class="text-xl font-semibold text-white">CRO Locked</p>
+      </div>
+      <div data-aos="fade-up"
+        class="data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">000</h2>
+        <p class="text-xl font-semibold text-white">CRO Burned</p>
+      </div>
+      <div data-aos="fade-up"
+        class="data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">000</h2>
+        <p class="text-xl font-semibold text-white">To LIquidity</p>
+      </div>
+    </div>
+  </section>
+
+  <!--Features Section-->
+  <section class="features-section bg-[#52412E] py-32 px-8" data-aos="fade-up">
+    <div class="features-text text-center mb-8">
+      <h1 class="text-6xl libertinus-serif-bold-bold text-amber-400 font-(serif:--font-libertinus)">Why Choose Nana's Juicy Vault?
+      </h1>
+      <p class="font-medium text-xl mt-6 text-white">Revolutionary features that make Nana the premier platform for
+        memory preservation and value creation</p>
+    </div>
+    <div class="features flex md:flex-row flex-col items-center text-center justify-center gap-8" data-aos="fade-up">
+      <div
+        class="feature flex flex-col items-center text-center justify-center data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+          class="w-16 h-16 text-amber-400">
+          <path d="M12 2C12 2 9 6 9 9c0 2.21 1.79 4 4 4s4-1.79 4-4c0-3-5-7-5-7z" />
+          <path
+            d="M12 22c-4.42 0-8-3.58-8-8 0-2.63 1.28-5.09 3.56-6.66A5.977 5.977 0 0012 16c2.21 0 4-1.79 4-4 0-1.07-.43-2.04-1.13-2.75C18.72 10.91 20 13.37 20 16c0 4.42-3.58 8-8 8z" />
+        </svg>
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">Deflationary Mechanism</h2>
+        <p class="text-xl font-semibold text-white">30% of every deposit is permanently burned, creating scarcity and
+          driving long-term value appreciation for
+          all holders</p>
+      </div>
+      <div
+        class="feature flex flex-col items-center text-center justify-center data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 px-8 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
+          class="w-16 h-16 text-amber-400">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 10-8 0v4M5 11h14v10H5V11z" />
+        </svg>
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">Secure Locking</h2>
+        <p class="text-xl font-semibold text-white">Your funds are safely locked in audited smart contracts with
+          guaranteed unlock dates and transparent
+          mechanisms</p>
+      </div>
+      <div
+        class="feature flex flex-col items-center text-center justify-center data-card bg-[#D4AF37]/10 rounded-lg shadow-lg gap-4 p-6 border-yellow-400/30 transition-all duration-400 ease-in hover:border-yellow-400/55 hover:shadow-[0_0_20px_#FFD700]">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-amber-400" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 6v6l4 2" />
+          <circle cx="8" cy="9" r="1" />
+          <circle cx="16" cy="9" r="1" />
+          <circle cx="12" cy="17" r="1" />
+        </svg>
+        <h2 class="text-3xl libertinus-serif-bold-bold font-bold text-amber-400">Community Driven</h2>
+        <p class="text-xl font-semibold text-white">Join a thriving community of collectors and investors building
+          sustainable value and memories together</p>
+      </div>
+  </section>
+
+  <!--Journey Section-->
+  <section class="journey-section flex flex-col justify-center items-center  bg-[#352315] py-32 px-8"
+    data-aos="fade-up">
+    <div class="text-center mb-8">
+      <h1 class="text-amber-400 mb-2 text-6xl font-bold libertinus-serif-bold-bold">Ready to Start Your Journey?</h1>
+      <p class="text-white mt-8 text-2xl">Transform your memories into valuable NFTs and participate in the future of
+        digital assets on $NANA</p>
+        <a href="./mint.html">
+            <button class="mt-12 px-8 py-6 pulse-glow bg-amber-400 font-semibold text-2xl ">Create Your First NFT</button>
+        </a>
+      
+    </div>
+    <div class="flex md:flex-row flex-col items-center justify-center gap-1 text-center">
+      <p class="text-white text-xl"><span class="text-amber-400">&star;</span> No hidden Fees <span
+          class="text-amber-400">&star;</span></p>
+      <p class="text-white text-xl"><span class="text-amber-400">&star;</span>Instant Processing<span
+          class="text-amber-400">&star;</span></p>
+      <p class="text-white text-xl"><span class="text-amber-400">&star;</span>Secure & Transplant<span
+          class="text-amber-400">&star;</span></p>
+    </div>
+  </section>
+
+  <!-- Mobile Menu -->
+    <div id="menu"
+      class="md:hidden flex items-center flex-row text- justify-between text-sm backdrop-blur-md bg-black/70 text-white px-6 py-4 fixed bottom-0 mb-4 right-4 left-4 rounded-full shadow-lg z-40">
+      <a href="./index.html" class="inline-flex tems-center gap-2 p-4 bg-amber-600 rounded-full active:text-[#D4AF37]">
+               <svg class="w-4 h-4 text-nanaLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path
+                d="M5.25 9.75V20.25A1.75 1.75 0 0 0 7 22h3.5v-5.25a1.5 1.5 0 0 1 3 0V22H17a1.75 1.75 0 0 0 1.75-1.75V9.75" />
+            </svg>
+       <span>Home</span>
+      </a>
+      <a href="./mint.html" class="p-4 active:text-[#D4AF37]">Mint</a>
+      <a href="./nfts.html" class="p-4 active:text-[#D4AF37]">NFTs</a>
+      <a href="./gallery.html" class="p-4 active:text-[#D4AF37]">Gallery</a>
+    </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
+<!--CRAN3-->
